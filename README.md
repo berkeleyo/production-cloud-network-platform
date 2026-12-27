@@ -1,4 +1,4 @@
-# Production Cloud Network Platform
+# Synthetic Azure Cloud Network Reference
 
 A synthetic Azure hub-and-spoke networking reference implemented in Terraform. This repository demonstrates secure ingress, tier segmentation, routing, NSG policy, Application Gateway/WAF configuration and offline Terraform validation without deploying live Azure infrastructure.
 
